@@ -1,0 +1,5 @@
+timestamp_simulated,event_simulated,scope_simulated,simulated_data
+2026-11-17 14:20,Deploy de página de destino,Site,True
+2026-11-19 23:40,Expansão automática de posicionamentos Advantage+ ativada no conjunto A02,Conjunto A02,True
+2026-11-20 09:15,Release de checkout,Checkout,True
+2026-11-21 10:00,Teste de preço encerrado sem alteração do preço principal,Produto,True
